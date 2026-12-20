@@ -82,6 +82,7 @@ export function Navigation() {
                   href={site.appStoreUrl}
                   target="_blank"
                   rel="noopener noreferrer"
+                  data-umami-event="Nav Get the App"
                 >
                   <AppleIcon />
                   Get the App
@@ -152,6 +153,8 @@ export function Navigation() {
                         href={site.appStoreUrl}
                         target="_blank"
                         rel="noopener noreferrer"
+                        data-umami-event="Download App Store"
+                        data-umami-event-location="mobile-menu"
                         onClick={() => setMobileMenuOpen(false)}
                       >
                         <AppleIcon />

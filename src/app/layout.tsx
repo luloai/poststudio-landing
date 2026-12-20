@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Figtree, Instrument_Serif } from "next/font/google";
 import localFont from "next/font/local";
+import Script from "next/script";
 import "./globals.css";
 
 import { JsonLd } from "@/components/json-ld";
@@ -28,6 +29,10 @@ const caveat = localFont({
   display: "swap",
 });
 
+const UMAMI_WEBSITE_ID = "f22600a1-10a4-4182-b857-cc7276730d59";
+const UMAMI_SCRIPT_URL =
+  process.env.NEXT_PUBLIC_UMAMI_SCRIPT_URL ?? "https://umami.yesidlopez.de/umami";
+
 export const metadata: Metadata = getDefaultMetadata();
 
 export const viewport: Viewport = {
@@ -47,6 +52,14 @@ export default function RootLayout({
       >
         <JsonLd data={getSiteJsonLd()} />
         {children}
+        {process.env.NODE_ENV === "production" ? (
+          <Script
+            id="umami-analytics"
+            src={UMAMI_SCRIPT_URL}
+            data-website-id={UMAMI_WEBSITE_ID}
+            strategy="afterInteractive"
+          />
+        ) : null}
       </body>
     </html>
   );

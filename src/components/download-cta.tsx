@@ -54,7 +54,7 @@ export function DownloadCTA() {
           transition={{ delay: 0.15, duration: 0.5 }}
           className="mt-9 flex justify-center"
         >
-          <AppStoreBadge tone="light" />
+          <AppStoreBadge tone="light" location="cta" />
         </motion.div>
 
         <motion.dl

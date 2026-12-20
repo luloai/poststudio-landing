@@ -61,7 +61,7 @@ export function Footer() {
               Terms of Use (EULA)
             </FooterLink>
             <FooterLink href={`mailto:${site.supportEmail}`}>Support</FooterLink>
-            <FooterLink href={site.appStoreUrl} external>
+            <FooterLink href={site.appStoreUrl} external umamiEvent="Download App Store">
               App Store page
             </FooterLink>
           </FooterColumn>
@@ -108,10 +108,12 @@ function FooterColumn({ title, children }: { title: string; children: React.Reac
 function FooterLink({
   href,
   external = false,
+  umamiEvent,
   children,
 }: {
   href: string;
   external?: boolean;
+  umamiEvent?: string;
   children: React.ReactNode;
 }) {
   return (
@@ -119,6 +121,9 @@ function FooterLink({
       <a
         href={href}
         {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+        {...(umamiEvent
+          ? { "data-umami-event": umamiEvent, "data-umami-event-location": "footer" }
+          : {})}
         className="text-sm text-paper/50 transition-colors hover:text-paper"
       >
         {children}

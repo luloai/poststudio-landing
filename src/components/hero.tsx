@@ -66,7 +66,7 @@ export function Hero() {
               transition={{ delay: 0.4, duration: 0.6 }}
               className="mt-9 flex flex-wrap items-center justify-center gap-5 lg:justify-start"
             >
-              <AppStoreBadge />
+              <AppStoreBadge location="hero" />
               <a
                 href="#templates"
                 className="text-[15px] font-bold text-ink underline decoration-olive-500 decoration-2 underline-offset-4 transition-colors hover:text-olive-700"
