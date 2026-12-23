@@ -32,7 +32,7 @@ export function Screens() {
               A look inside
             </span>
             <h2 id="screens-heading" className="mt-3 font-display text-4xl leading-[1.02] tracking-tight sm:text-5xl lg:text-6xl">
-              Dark, calm, <span className="italic text-butter">out of your photos&apos; way</span>
+              Bright, calm, <span className="italic text-butter">out of your photos&apos; way</span>
             </h2>
           </div>
           <p className="max-w-sm text-paper/60">

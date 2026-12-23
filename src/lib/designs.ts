@@ -79,7 +79,7 @@ export const sizeOptions: { key: SizeKey; label: string; use: string }[] = [
   { key: "16:9", label: "Wide", use: "Video & YouTube" },
 ];
 
-/** Screenshots taken in the iOS Simulator (1206×2622, scaled to 506×1100). */
+/** Screenshots taken in the iOS Simulator (1320×2868, scaled to 660×1434). */
 export interface Screen {
   src: string;
   alt: string;
@@ -93,8 +93,8 @@ const screen = (name: string, alt: string, caption: string): Screen => ({
 });
 
 export const screens = {
-  home: screen("home", "PostStudio home screen with blank sizes and photo grid templates", "Start from a template or a blank size"),
-  homeRecaps: screen("home-recaps", "PostStudio home screen with Month recap and Christmas templates", "Templates grouped by moment"),
+  home: screen("home", "PostStudio home screen with red and purple size tiles and the template gallery", "Start from a template or a blank size"),
+  homeRecaps: screen("home-recaps", "PostStudio home screen showing the Months templates", "Templates grouped by moment"),
   editor: screen("editor", "Editing the Balloon Month carousel in PostStudio", "Edit right on the design"),
   editorBest: screen("editor-best", "Editing The Best of This Month in PostStudio", "Three slides, one story"),
   editorMonths: screen("editor-months", "Editing Month in 4 Photos in PostStudio", "Twelve months, ready to go"),

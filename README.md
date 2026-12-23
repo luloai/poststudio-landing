@@ -59,12 +59,12 @@ src/
 
 ## Screenshots and designs
 
-- `public/images/screens/` are screenshots of the Debug build in the iOS Simulator (iPhone 18 Pro,
-  status bar set to 9:41), scaled to 506×1100.
+- `public/images/screens/` are screenshots of the Debug build in the iOS Simulator (iPhone 17 Pro Max,
+  status bar set to 9:41), scaled to 660×1434.
 - `public/images/designs/` are the templates exported from the app's own canvas at full size, then
   scaled to 960 px.
 - The photos inside them are sample photos from [Picsum](https://picsum.photos) (Unsplash licence).
-  They were put in the empty photo slots through the Web Inspector, so no app code changed.
+  They were put in the empty photo slots in a throwaway copy of the app, so no app code changed.
 
 ## Placeholders to replace before launch
 

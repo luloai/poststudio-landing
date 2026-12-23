@@ -10,7 +10,7 @@ interface PhoneFrameProps {
   sizes?: string;
 }
 
-/** An iPhone bezel around a real Simulator screenshot (506×1100). */
+/** An iPhone bezel around a real Simulator screenshot (660×1434). */
 export function PhoneFrame({
   src,
   alt,
@@ -25,7 +25,7 @@ export function PhoneFrame({
         className,
       )}
     >
-      <div className="relative aspect-[506/1100] overflow-hidden rounded-[2.5rem] bg-[#111]">
+      <div className="relative aspect-[660/1434] overflow-hidden rounded-[2.5rem] bg-[#fcfafd]">
         <Image
           src={src}
           alt={alt}
