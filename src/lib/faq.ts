@@ -12,9 +12,9 @@ export interface FaqItem {
 export function getFaqs(): FaqItem[] {
   return [
     {
-      question: "What is the Posts app?",
+      question: "What is the PostStudio app?",
       answer:
-        "Posts is a template app for iPhone that turns your photos into Instagram posts, stories and carousels. Pick a template, fill the photo slots from your library, change the words, fonts and stickers, and save the result to Photos.",
+        "PostStudio is a template app for iPhone that turns your photos into Instagram posts, stories and carousels. Pick a template, fill the photo slots from your library, change the words, fonts and stickers, and save the result to Photos.",
     },
     {
       question: "Which sizes can I make?",
@@ -39,7 +39,7 @@ export function getFaqs(): FaqItem[] {
     {
       question: "Can I use my own fonts?",
       answer:
-        "Yes. Posts comes with 43 fonts, from clean sans serifs to handwriting and pixel fonts, and you can upload a font file of your own.",
+        "Yes. PostStudio comes with 43 fonts, from clean sans serifs to handwriting and pixel fonts, and you can upload a font file of your own.",
     },
     {
       question: "Do I need an account?",
@@ -47,21 +47,21 @@ export function getFaqs(): FaqItem[] {
         "No. There is no sign-up and no login. Your projects are saved on your iPhone as you work.",
     },
     {
-      question: "Is Posts free?",
-      answer: "Yes. Posts is free to download, with no ads.",
+      question: "Is PostStudio free?",
+      answer: "Yes. PostStudio is free to download, with no ads.",
     },
     {
       question: "Are my photos private?",
       answer:
-        "Your photos and designs stay on your iPhone or iPad. Posts reads your photo library only so you can pick photos, has no analytics or tracking, and never uploads your designs. It goes online only to download new templates and fonts.",
+        "Your photos and designs stay on your iPhone or iPad. PostStudio reads your photo library only so you can pick photos, has no analytics or tracking, and never uploads your designs. It goes online only to download new templates and fonts.",
     },
     {
-      question: "Is Posts available on Android?",
-      answer: `Not yet. Posts is an iPhone app (it also runs on iPad) and needs ${site.minimumOs} or later.`,
+      question: "Is PostStudio available on Android?",
+      answer: `Not yet. PostStudio is an iPhone app (it also runs on iPad) and needs ${site.minimumOs} or later.`,
     },
     {
-      question: "Who makes Posts?",
-      answer: `Posts is made by ${site.company}. For support, email ${site.supportEmail}.`,
+      question: "Who makes PostStudio?",
+      answer: `PostStudio is made by ${site.company}. For support, email ${site.supportEmail}.`,
     },
   ];
 }

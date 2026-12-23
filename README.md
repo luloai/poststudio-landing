@@ -1,6 +1,6 @@
-# Posts — Landing
+# PostStudio — Landing
 
-Landing page for **Posts**, the iPhone app that turns your photos into Instagram posts, stories
+Landing page for **PostStudio**, the iPhone app that turns your photos into Instagram posts, stories
 and carousels (the `PostsStudio` Xcode project in `saradrada/poststudio`). Built with Next.js
 (App Router), React 19, Tailwind CSS v4 and shadcn/ui, on the same template as the Dibs landing.
 
@@ -79,7 +79,7 @@ src/
 
 Colors live in `@theme inline` in `src/app/globals.css`, taken from the app icon and templates:
 
-- `olive` — the icon's tile: brand, CTAs, the "Made in Posts" band
+- `olive` — the icon's tile: brand, CTAs, the "Made in PostStudio" band
 - `butter` — the app's own accent (`#f6ec8e`): highlights and notes
 - `blush`, `sky` — the icon's pink square and the empty photo slot's sky
 - `gold` — the icon's star
