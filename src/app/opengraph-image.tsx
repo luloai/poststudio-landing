@@ -2,7 +2,7 @@ import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { ImageResponse } from "next/og";
 
-export const alt = "Posts: templates for Instagram posts, stories and carousels";
+export const alt = "PostStudio: templates for Instagram posts, stories and carousels";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -52,7 +52,7 @@ export default async function OpenGraphImage() {
         >
           <div style={{ display: "flex", alignItems: "center", gap: 18 }}>
             <img src={icon} width={72} height={72} alt="" style={{ borderRadius: 18 }} />
-            <div style={{ color: "#191814", fontSize: 44, fontWeight: 700 }}>Posts</div>
+            <div style={{ color: "#191814", fontSize: 44, fontWeight: 700 }}>PostStudio</div>
           </div>
 
           <div style={{ display: "flex", flexDirection: "column" }}>

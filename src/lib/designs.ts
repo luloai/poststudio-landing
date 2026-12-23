@@ -1,5 +1,5 @@
 /**
- * Finished designs exported from the Posts app (see README: "Screenshots and designs").
+ * Finished designs exported from the PostStudio app (see README: "Screenshots and designs").
  * Sizes are the files in public/images/designs, so next/image never has to guess.
  */
 export interface Design {
@@ -93,19 +93,19 @@ const screen = (name: string, alt: string, caption: string): Screen => ({
 });
 
 export const screens = {
-  home: screen("home", "Posts home screen with blank sizes and photo grid templates", "Start from a template or a blank size"),
-  homeRecaps: screen("home-recaps", "Posts home screen with Month recap and Christmas templates", "Templates grouped by moment"),
-  editor: screen("editor", "Editing the Balloon Month carousel in Posts", "Edit right on the design"),
-  editorBest: screen("editor-best", "Editing The Best of This Month in Posts", "Three slides, one story"),
-  editorMonths: screen("editor-months", "Editing Month in 4 Photos in Posts", "Twelve months, ready to go"),
-  editorXmas: screen("editor-xmas", "Editing the Merry Christmas template in Posts", "Festive in two taps"),
+  home: screen("home", "PostStudio home screen with blank sizes and photo grid templates", "Start from a template or a blank size"),
+  homeRecaps: screen("home-recaps", "PostStudio home screen with Month recap and Christmas templates", "Templates grouped by moment"),
+  editor: screen("editor", "Editing the Balloon Month carousel in PostStudio", "Edit right on the design"),
+  editorBest: screen("editor-best", "Editing The Best of This Month in PostStudio", "Three slides, one story"),
+  editorMonths: screen("editor-months", "Editing Month in 4 Photos in PostStudio", "Twelve months, ready to go"),
+  editorXmas: screen("editor-xmas", "Editing the Merry Christmas template in PostStudio", "Festive in two taps"),
   editorStory: screen("editor-story", "Merry Christmas resized to a 9:16 story", "Same design, story size"),
-  editorMoon: screen("editor-moon", "Editing the To the Moon template in Posts", "Five photos, one constellation"),
-  editorTable: screen("editor-table", "Editing the On the Table template in Posts", "Write your menu over the photo"),
-  editorStars: screen("editor-stars", "Editing the Little Stars story in Posts", "Stamp frames on linen"),
-  editorYours: screen("editor-yours", "Editing the Make It Yours carousel in Posts", "Every month, your way"),
-  overview: screen("overview", "Carousel overview in Posts with slides side by side", "See the whole carousel"),
-  background: screen("background", "Background tab in Posts: photo, grid, colour and texture", "Colour, gradient or texture"),
-  format: screen("format", "Format tab in Posts with six post sizes", "Six sizes, plus custom"),
-  stickers: screen("stickers", "Stickers tab in Posts with stamp and polaroid frames", "Frames and stickers"),
+  editorMoon: screen("editor-moon", "Editing the To the Moon template in PostStudio", "Five photos, one constellation"),
+  editorTable: screen("editor-table", "Editing the On the Table template in PostStudio", "Write your menu over the photo"),
+  editorStars: screen("editor-stars", "Editing the Little Stars story in PostStudio", "Stamp frames on linen"),
+  editorYours: screen("editor-yours", "Editing the Make It Yours carousel in PostStudio", "Every month, your way"),
+  overview: screen("overview", "Carousel overview in PostStudio with slides side by side", "See the whole carousel"),
+  background: screen("background", "Background tab in PostStudio: photo, grid, colour and texture", "Colour, gradient or texture"),
+  format: screen("format", "Format tab in PostStudio with six post sizes", "Six sizes, plus custom"),
+  stickers: screen("stickers", "Stickers tab in PostStudio with stamp and polaroid frames", "Frames and stickers"),
 } as const;

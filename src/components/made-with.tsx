@@ -35,7 +35,7 @@ export function MadeWith() {
     <section aria-labelledby="made-with-heading" className="marquee relative overflow-hidden bg-olive-600 py-14 lg:py-20">
       <div className="mx-auto mb-10 flex max-w-7xl flex-col items-center gap-3 px-4 text-center sm:px-6 lg:px-8">
         <p className="flex items-center gap-2 text-sm font-bold uppercase tracking-[0.16em] text-butter">
-          <Star className="h-4 w-4 text-gold" /> Made in Posts <Star className="h-4 w-4 text-gold" />
+          <Star className="h-4 w-4 text-gold" /> Made in PostStudio <Star className="h-4 w-4 text-gold" />
         </p>
         <h2 id="made-with-heading" className="font-display text-4xl leading-tight text-paper sm:text-5xl">
           Real designs, <span className="italic text-butter">straight out of the app</span>

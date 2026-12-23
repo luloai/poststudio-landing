@@ -20,7 +20,7 @@ export function Faq() {
           id="faq-heading"
           className="mt-3 font-display text-4xl tracking-tight text-ink sm:text-5xl"
         >
-          Questions about Posts
+          Questions about PostStudio
         </h2>
         <p className="mt-3 text-base text-ink-600">
           Everything people ask before they make their first post.

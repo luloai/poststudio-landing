@@ -55,7 +55,7 @@ export function Hero() {
               transition={{ delay: 0.25, duration: 0.6 }}
               className="mx-auto mt-7 max-w-lg text-lg leading-relaxed text-ink-600 sm:text-xl lg:mx-0"
             >
-              Posts is a little design studio in your pocket. Pick a template,
+              PostStudio is a little design studio in your pocket. Pick a template,
               drop in your photos and words, and save posts, stories and
               carousels to Photos, in any size.
             </motion.p>

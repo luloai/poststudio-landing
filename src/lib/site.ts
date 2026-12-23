@@ -1,19 +1,19 @@
 export const site = {
-  name: "Posts",
+  name: "PostStudio",
   /** TODO: set to the real App Store name once the listing exists. */
-  appStoreName: "Posts: Post & Story Templates",
+  appStoreName: "PostStudio: Carousel Maker",
   tagline: "Pretty posts from your own photos",
   /** ~56 chars. Default <title> (search results + browser tab). Leads with the head keyword. */
-  title: "Posts: Instagram Post, Story & Carousel Templates for iPhone",
-  titleTemplate: "%s | Posts",
+  title: "PostStudio: Instagram Post, Story & Carousel Templates for iPhone",
+  titleTemplate: "%s | PostStudio",
   /**
    * ~155 chars, benefit-led. Meta description + Open Graph.
    * Only claim features that ship in the app (see `appFeatures`).
    */
   description:
-    "Posts turns your photos into Instagram posts, stories and carousels. Pick a template, add photos and words, and save it to Photos in any size. For iPhone.",
+    "PostStudio turns your photos into Instagram posts, stories and carousels. Pick a template, add photos and words, and save it to Photos in any size. For iPhone.",
   privacyDescription:
-    "Privacy policy for Posts. No account, no ads, no analytics. Your designs and photos stay on your iPhone or iPad.",
+    "Privacy policy for PostStudio. No account, no ads, no analytics. Your designs and photos stay on your iPhone or iPad.",
   keywords: [
     "instagram post maker",
     "instagram story templates",
@@ -25,7 +25,7 @@ export const site = {
     "story maker",
     "photo grid app",
     "christmas post template",
-    "Posts app",
+    "PostStudio app",
   ],
   locale: "en_US",
   language: "en",
@@ -37,7 +37,7 @@ export const site = {
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://poststudio.luloai.com",
   /** Square app icon, used in structured data. */
   logo: "/images/app-icon.png",
-  ogImageAlt: "Posts: templates for Instagram posts, stories and carousels",
+  ogImageAlt: "PostStudio: templates for Instagram posts, stories and carousels",
   /** TODO: replace with the real App Store listing once the app is published. */
   appStoreUrl: "#",
   /**
