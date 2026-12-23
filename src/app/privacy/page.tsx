@@ -17,17 +17,17 @@ export default function PrivacyPolicy() {
       <h1 className="mb-3 font-display text-4xl tracking-tight text-ink sm:text-5xl">
         Privacy Policy for {site.name}
       </h1>
-      <p className="mb-10 text-sm text-ink-500">Last updated: December 16, 2026</p>
+      <p className="mb-10 text-sm text-ink-500">Last updated: December 23, 2026</p>
 
       <p className="mb-10 leading-relaxed text-ink-800">
         <strong>{site.name}</strong> helps you turn your photos into posts,
         stories and carousels. This policy explains what the app stores, what
         it sends over the internet, and what control you have. The short
         version: there is no account, no ads and no analytics, and your
-        photos and designs stay on your iPhone.
+        photos and designs stay on your iPhone or iPad.
       </p>
 
-      <Section title="1. What stays on your iPhone">
+      <Section title="1. What stays on your device">
         <List
           items={[
             "Your projects: the photos and videos you put in them, your texts and every design choice",
@@ -61,8 +61,8 @@ export default function PrivacyPolicy() {
           ]}
         />
         <p className="mt-4 leading-relaxed text-ink-800">
-          You can change any of these in the iPhone&apos;s Settings app at any
-          time.
+          You can change any of these in the Settings app of your iPhone or
+          iPad at any time.
         </p>
       </Section>
 
@@ -79,11 +79,6 @@ export default function PrivacyPolicy() {
               <strong>Fonts</strong>: fonts are loaded from Google Fonts, which
               sees the request&apos;s IP address. See{" "}
               <TextLink href="https://policies.google.com/privacy">Google&apos;s Privacy Policy</TextLink>.
-            </>,
-            <>
-              <strong>Links you paste</strong>: if you paste a link (for
-              example a restaurant&apos;s website) to fill in a place&apos;s name
-              and address, the app opens that page to read it.
             </>,
             <>
               <strong>Sharing</strong>: when you use Share, the design goes
