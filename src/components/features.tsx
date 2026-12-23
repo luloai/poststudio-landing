@@ -55,7 +55,7 @@ const features: Feature[] = [
   {
     title: "Text like TikTok",
     description:
-      "Double tap a word and type right on the design. 38 fonts to play with, or upload your own.",
+      "Double tap a word and type right on the design. 43 fonts to play with, or upload your own.",
     icon: Type,
     tone: "bg-olive-300",
   },

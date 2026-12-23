@@ -13,7 +13,7 @@ export const site = {
   description:
     "Posts turns your photos into Instagram posts, stories and carousels. Pick a template, add photos and words, and save it to Photos in any size. For iPhone.",
   privacyDescription:
-    "Privacy policy for Posts. No account, no ads, no analytics. Your designs and photos stay on your iPhone.",
+    "Privacy policy for Posts. No account, no ads, no analytics. Your designs and photos stay on your iPhone or iPad.",
   keywords: [
     "instagram post maker",
     "instagram story templates",
@@ -65,7 +65,7 @@ export const navLinks = [
 /** Only true, countable facts, taken from the app. */
 export const stats = [
   { value: "6", label: "Sizes + custom" },
-  { value: "38", label: "Fonts + yours" },
+  { value: "43", label: "Fonts + yours" },
   { value: "0", label: "Sign-ups" },
 ] as const;
 
@@ -76,7 +76,7 @@ export const appFeatures = [
   "Month recap carousels with one slide per month",
   "Carousels: add, reorder and preview slides in one overview",
   "Photos and videos in any photo slot; pan and zoom to crop",
-  "Edit text in place, like TikTok, with 38 fonts or a font you upload",
+  "Edit text in place, like TikTok, with 43 fonts or a font you upload",
   "Backgrounds: your photo, a photo grid, a colour, a gradient, or a texture like fabric, paper, linen or grain",
   "Stickers and frames (stamp, polaroid, little stars) that you can recolour and swap",
   "Alignment guides, multi-select, group, lock, undo and redo",

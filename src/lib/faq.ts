@@ -39,7 +39,7 @@ export function getFaqs(): FaqItem[] {
     {
       question: "Can I use my own fonts?",
       answer:
-        "Yes. Posts comes with 38 fonts, from clean sans serifs to handwriting and pixel fonts, and you can upload a font file of your own.",
+        "Yes. Posts comes with 43 fonts, from clean sans serifs to handwriting and pixel fonts, and you can upload a font file of your own.",
     },
     {
       question: "Do I need an account?",
@@ -53,7 +53,7 @@ export function getFaqs(): FaqItem[] {
     {
       question: "Are my photos private?",
       answer:
-        "Your photos and designs stay on your iPhone. Posts reads your photo library only so you can pick photos, has no analytics or tracking, and never uploads your designs. It goes online only to download new templates, or to read a link you paste in yourself.",
+        "Your photos and designs stay on your iPhone or iPad. Posts reads your photo library only so you can pick photos, has no analytics or tracking, and never uploads your designs. It goes online only to download new templates and fonts.",
     },
     {
       question: "Is Posts available on Android?",
