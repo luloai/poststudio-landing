@@ -11,7 +11,7 @@ const badgeVariants = cva(
       variant: {
         default: "bg-primary text-primary-foreground [a&]:hover:bg-primary/90",
         sage: "bg-sage-100 text-ink [a&]:hover:bg-sage-200",
-        butter: "bg-butter-100 text-ink [a&]:hover:bg-butter-200",
+        lilac: "bg-lilac-100 text-ink [a&]:hover:bg-lilac-200",
         tomato: "bg-tomato-100 text-ink [a&]:hover:bg-tomato-200",
         secondary:
           "bg-secondary text-secondary-foreground [a&]:hover:bg-secondary/90",

@@ -70,14 +70,14 @@ export function Navigation() {
                 className={`rounded-full px-4 py-2 text-[15px] font-bold tracking-tight transition-colors duration-200 ${
                   activeSection === link.href
                     ? "text-ink"
-                    : "text-ink/55 hover:text-ink"
+                    : "text-ink/75 hover:text-ink"
                 }`}
               >
                 {link.label}
               </a>
             ))}
             <div className="ml-4">
-              <Button asChild variant="olive">
+              <Button asChild variant="red">
                 <a
                   href={site.appStoreUrl}
                   target="_blank"
@@ -136,7 +136,7 @@ export function Navigation() {
                       className={`rounded-xl px-4 py-2.5 text-[15px] font-bold tracking-tight transition-colors ${
                         activeSection === link.href
                           ? "text-ink"
-                          : "text-ink/55 hover:text-ink"
+                          : "text-ink/75 hover:text-ink"
                       }`}
                     >
                       {link.label}
@@ -148,7 +148,7 @@ export function Navigation() {
                     transition={{ delay: 0.3 }}
                     className="mt-2 px-4"
                   >
-                    <Button asChild variant="olive" className="w-full">
+                    <Button asChild variant="red" className="w-full">
                       <a
                         href={site.appStoreUrl}
                         target="_blank"

@@ -26,14 +26,11 @@ export function Sizes() {
   const h = r >= 1 ? box / r : box;
 
   return (
-    <section id="sizes" className="paper-grid relative overflow-hidden bg-paper-50 py-16 lg:py-24">
+    <section id="sizes" className="relative overflow-hidden bg-lilac-100 py-16 lg:py-24">
       <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16 lg:px-8">
         <div>
-          <span className="text-sm font-bold uppercase tracking-[0.16em] text-olive-700">
-            Every size
-          </span>
-          <h2 className="mt-3 font-display text-4xl leading-[1.02] tracking-tight text-ink sm:text-5xl lg:text-6xl">
-            Design it once. <span className="italic text-olive-700">Post it everywhere.</span>
+          <h2 className="font-display text-4xl leading-[1.02] tracking-tight text-ink sm:text-5xl lg:text-6xl">
+            Design it once. <span className="italic text-red">Post it everywhere.</span>
           </h2>
           <p className="mt-5 max-w-md text-lg leading-relaxed text-ink-600">
             Every template knows how to rearrange itself. Switch from a 4:5 post
@@ -52,7 +49,7 @@ export function Sizes() {
                   onClick={() => setDesignId(d.id)}
                   className={`rounded-full px-4 py-2 text-sm font-bold transition-colors ${
                     d.id === designId
-                      ? "bg-olive-600 text-paper"
+                      ? "bg-violet text-paper"
                       : "bg-white text-ink-600 ring-1 ring-ink/10 hover:text-ink"
                   }`}
                 >
@@ -83,7 +80,7 @@ export function Sizes() {
                   >
                     <span
                       aria-hidden="true"
-                      className={`block rounded-[4px] border-2 ${on ? "border-butter" : "border-ink/60"}`}
+                      className={`block rounded-[4px] border-2 ${on ? "border-lilac" : "border-ink/60"}`}
                       style={{
                         width: ratio[o.key] >= 1 ? 26 : 26 * ratio[o.key],
                         height: ratio[o.key] >= 1 ? 26 / ratio[o.key] : 26,
@@ -104,9 +101,9 @@ export function Sizes() {
         </div>
 
         <div className="relative flex min-h-[460px] items-center justify-center sm:min-h-[520px]">
-          <div className="absolute h-[380px] w-[380px] rounded-full bg-butter/60 blur-[90px]" />
-          <Sparkle className="animate-twinkle absolute right-[12%] top-6 h-9 w-9 text-gold" />
-          <Sparkle className="absolute bottom-10 left-[10%] h-6 w-6 text-blush-700" />
+          <div className="absolute h-[380px] w-[380px] rounded-full bg-lilac/70 blur-[90px]" />
+          <Sparkle className="animate-twinkle absolute right-[12%] top-6 h-9 w-9 text-red" />
+          <Sparkle className="absolute bottom-10 left-[10%] h-6 w-6 text-violet" />
 
           <div className="relative origin-center scale-[0.78] sm:scale-100">
             <motion.div
@@ -132,9 +129,9 @@ export function Sizes() {
               key={shownSize}
               initial={{ opacity: 0, y: 6 }}
               animate={{ opacity: 1, y: 0 }}
-              className="absolute -bottom-12 left-1/2 -translate-x-1/2 whitespace-nowrap font-hand text-2xl text-ink-600"
+              className="absolute -bottom-12 left-1/2 -translate-x-1/2 whitespace-nowrap font-display italic text-2xl text-ink-600"
             >
-              {sizeOptions.find((o) => o.key === shownSize)?.use} · {shownSize}
+              {sizeOptions.find((o) => o.key === shownSize)?.use}, {shownSize}
             </motion.span>
           </div>
         </div>

@@ -13,7 +13,7 @@ export function Faq() {
     >
       <JsonLd data={getFaqJsonLd()} />
       <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
-        <p className="text-sm font-bold uppercase tracking-[0.16em] text-olive-700">
+        <p className="text-sm font-bold uppercase tracking-[0.16em] text-violet">
           FAQ
         </p>
         <h2
@@ -32,7 +32,7 @@ export function Faq() {
               open={index === 0}
               className="group py-5"
             >
-              <summary className="cursor-pointer text-lg font-bold text-ink marker:text-olive-600">
+              <summary className="cursor-pointer text-lg font-bold text-ink marker:text-red">
                 {item.question}
               </summary>
               <p className="mt-3 text-[15px] leading-relaxed text-ink-600">

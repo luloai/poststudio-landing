@@ -14,7 +14,7 @@ const makeLinks = [
 
 export function Footer() {
   return (
-    <footer className="relative overflow-hidden bg-[#141410] text-paper">
+    <footer className="relative overflow-hidden bg-ink-950 text-paper">
       <div className="relative z-20 mx-auto max-w-7xl px-6 pt-14 md:px-12">
         <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-5">
           <div className="sm:col-span-2">
@@ -28,7 +28,7 @@ export function Footer() {
               />
               <span className="font-display text-2xl leading-none">{site.name}</span>
             </Link>
-            <p className="max-w-xs text-sm leading-relaxed text-paper/50">
+            <p className="max-w-xs text-sm leading-relaxed text-paper/60">
               {site.tagline}. Templates for Instagram posts, stories and
               carousels, in every size, on iPhone.
             </p>
@@ -53,7 +53,7 @@ export function Footer() {
 
           <FooterColumn title="More">
             <li>
-              <Link href="/privacy" className="text-sm text-paper/50 transition-colors hover:text-paper">
+              <Link href="/privacy" className="text-sm text-paper/60 transition-colors hover:text-paper">
                 Privacy Policy
               </Link>
             </li>
@@ -74,21 +74,21 @@ export function Footer() {
           >
             post it.
           </p>
-          <p className="absolute bottom-6 right-1 max-w-[240px] pr-1 text-right font-hand text-xl leading-snug text-paper/40 sm:bottom-10">
+          <p className="absolute bottom-6 right-1 max-w-[240px] pr-1 text-right font-display italic text-xl leading-snug text-paper/55 sm:bottom-10">
             Made for people with 4,000 photos and nothing to post.
           </p>
         </div>
 
         <div className="flex flex-col items-center justify-between gap-3 border-t border-paper/10 py-5 sm:flex-row">
-          <p className="text-xs text-paper/40">
+          <p className="text-xs text-paper/55">
             &copy; {new Date().getFullYear()} {site.company}. All rights reserved.
             iPhone is a trademark of Apple Inc. Instagram is a trademark of Meta
             Platforms, Inc.
           </p>
           <div className="flex items-center gap-1.5 text-sm font-bold">
-            <span className="text-sky">pick it,</span>
-            <span className="text-butter">make it,</span>
-            <span className="text-blush">post it</span>
+            <span className="text-red-300">pick it,</span>
+            <span className="text-cloud">make it,</span>
+            <span className="text-lilac">post it</span>
           </div>
         </div>
       </div>
@@ -124,7 +124,7 @@ function FooterLink({
         {...(umamiEvent
           ? { "data-umami-event": umamiEvent, "data-umami-event-location": "footer" }
           : {})}
-        className="text-sm text-paper/50 transition-colors hover:text-paper"
+        className="text-sm text-paper/60 transition-colors hover:text-paper"
       >
         {children}
       </a>

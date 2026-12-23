@@ -11,10 +11,10 @@ const buttonVariants = cva(
       variant: {
         default:
           "bg-ink text-paper rounded-full hover:bg-ink-700 hover:shadow-lg hover:shadow-ink/20 active:scale-[0.97]",
-        olive:
-          "bg-olive-600 text-paper rounded-full hover:bg-olive-700 hover:shadow-lg hover:shadow-olive-600/30 active:scale-[0.97]",
-        butter:
-          "bg-butter-500 text-ink rounded-full hover:bg-butter-600 hover:shadow-lg hover:shadow-butter-600/40 active:scale-[0.97]",
+        red:
+          "bg-red text-paper rounded-full hover:bg-red-700 hover:shadow-lg hover:shadow-red/30 active:scale-[0.97]",
+        lilac:
+          "bg-lilac text-ink rounded-full hover:bg-lilac-200 hover:shadow-lg hover:shadow-violet/20 active:scale-[0.97]",
         destructive:
           "bg-destructive text-white rounded-full hover:bg-destructive/90 focus-visible:ring-destructive/20",
         outline:
@@ -22,7 +22,7 @@ const buttonVariants = cva(
         secondary:
           "bg-secondary text-secondary-foreground rounded-full hover:bg-secondary/80",
         ghost: "hover:bg-accent hover:text-accent-foreground rounded-full",
-        link: "text-olive-700 underline-offset-4 hover:underline",
+        link: "text-violet underline-offset-4 hover:underline",
       },
       size: {
         default: "h-10 px-5 py-2.5 has-[>svg]:px-4",
