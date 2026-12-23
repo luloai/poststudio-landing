@@ -25,7 +25,7 @@ export default async function OpenGraphImage() {
           width: "100%",
           height: "100%",
           display: "flex",
-          backgroundColor: "#F7F2E8",
+          backgroundColor: "#F3EBF7",
           padding: "60px 64px",
           gap: 30,
           position: "relative",
@@ -38,7 +38,7 @@ export default async function OpenGraphImage() {
             right: 0,
             bottom: 0,
             height: 70,
-            backgroundColor: "#8FA332",
+            backgroundColor: "#DC1430",
           }}
         />
         <div
@@ -52,13 +52,13 @@ export default async function OpenGraphImage() {
         >
           <div style={{ display: "flex", alignItems: "center", gap: 18 }}>
             <img src={icon} width={72} height={72} alt="" style={{ borderRadius: 18 }} />
-            <div style={{ color: "#191814", fontSize: 44, fontWeight: 700 }}>PostStudio</div>
+            <div style={{ color: "#2B0A35", fontSize: 44, fontWeight: 700 }}>PostStudio</div>
           </div>
 
           <div style={{ display: "flex", flexDirection: "column" }}>
             <div
               style={{
-                color: "#191814",
+                color: "#2B0A35",
                 fontSize: 74,
                 fontWeight: 800,
                 lineHeight: 1.0,
@@ -68,25 +68,25 @@ export default async function OpenGraphImage() {
               }}
             >
               <span>Your camera roll,</span>
-              <span style={{ color: "#535F22" }}>post-ready.</span>
+              <span style={{ color: "#DC1430" }}>post-ready.</span>
             </div>
-            <div style={{ marginTop: 22, color: "#514D44", fontSize: 28, lineHeight: 1.35 }}>
+            <div style={{ marginTop: 22, color: "#5A4264", fontSize: 28, lineHeight: 1.35 }}>
               Templates for Instagram posts, stories and carousels.
             </div>
           </div>
 
           <div style={{ display: "flex", gap: 12 }}>
             {[
-              ["Every size", "#CBE6FA"],
-              ["Carousels", "#F6EC8E"],
-              ["Month recaps", "#F4B8DC"],
-              ["No account", "#FFFFFF"],
-            ].map(([tag, bg]) => (
+              ["Every size", "#D3B8F2", "#2B0A35"],
+              ["Carousels", "#7424B4", "#FCFAFD"],
+              ["Month recaps", "#DC1430", "#FCFAFD"],
+              ["No account", "#FFFFFF", "#2B0A35"],
+            ].map(([tag, bg, fg]) => (
               <div
                 key={tag}
                 style={{
                   backgroundColor: bg,
-                  color: "#191814",
+                  color: fg,
                   fontSize: 20,
                   fontWeight: 700,
                   padding: "10px 18px",
@@ -109,7 +109,7 @@ export default async function OpenGraphImage() {
               backgroundColor: "#FFFFFF",
               padding: 10,
               transform: "rotate(-8deg)",
-              boxShadow: "0 18px 40px rgba(25,24,20,0.25)",
+              boxShadow: "0 18px 40px rgba(43,10,53,0.25)",
             }}
           >
             <img src={b} width={220} height={275} alt="" />
@@ -123,7 +123,7 @@ export default async function OpenGraphImage() {
               backgroundColor: "#FFFFFF",
               padding: "10px 10px 40px",
               transform: "rotate(6deg)",
-              boxShadow: "0 18px 40px rgba(25,24,20,0.28)",
+              boxShadow: "0 18px 40px rgba(43,10,53,0.28)",
             }}
           >
             <img src={a} width={240} height={300} alt="" />

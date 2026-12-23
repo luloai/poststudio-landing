@@ -11,30 +11,20 @@ import { stats } from "@/lib/site";
 
 export function Hero() {
   return (
-    <section className="paper-grid relative flex min-h-screen items-center overflow-hidden bg-paper pt-16">
+    <section className="relative flex min-h-screen items-center overflow-hidden bg-gradient-to-b from-lilac/75 via-lilac-200/60 to-paper pt-16">
       <div className="pointer-events-none absolute inset-0 overflow-hidden">
-        <div className="absolute -left-24 top-10 h-[460px] w-[460px] rounded-full bg-sky/70 blur-[120px]" />
-        <div className="absolute -right-24 bottom-24 h-[420px] w-[420px] rounded-full bg-blush/50 blur-[120px]" />
-        <div className="absolute left-[46%] top-20 h-[260px] w-[260px] rounded-full bg-butter/60 blur-[100px]" />
+        <div className="absolute -left-24 top-10 h-[460px] w-[460px] rounded-full bg-white/40 blur-[120px]" />
+        <div className="absolute -right-24 bottom-24 h-[420px] w-[420px] rounded-full bg-red/15 blur-[120px]" />
+        <div className="absolute left-[46%] top-20 h-[260px] w-[260px] rounded-full bg-cloud blur-[100px]" />
       </div>
 
-      <Cloud className="pointer-events-none absolute left-[6%] top-28 hidden w-24 text-white drop-shadow-sm lg:block" />
-      <Cloud className="pointer-events-none absolute right-[38%] top-24 hidden w-16 text-white/90 lg:block" />
+      <Cloud className="pointer-events-none absolute left-[6%] top-28 hidden w-24 text-cloud drop-shadow-sm lg:block" />
+      <Cloud className="pointer-events-none absolute right-[38%] top-24 hidden w-16 text-cloud lg:block" />
       <Hills className="pointer-events-none absolute inset-x-0 bottom-0 h-20 w-full opacity-90 sm:h-28" />
 
       <div className="relative z-10 mx-auto w-full max-w-7xl px-4 pb-28 pt-16 sm:px-6 lg:px-8 lg:pb-36 lg:pt-20">
         <div className="grid grid-cols-1 items-center gap-16 lg:grid-cols-[1.05fr_0.95fr] lg:gap-6">
           <div className="text-center lg:text-left">
-            <motion.p
-              initial={{ opacity: 0, y: 12 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5 }}
-              className="mb-6 inline-flex items-center gap-2 rounded-full bg-white/70 px-4 py-1.5 text-[13px] font-bold uppercase tracking-[0.16em] text-olive-700 ring-1 ring-olive-600/15 backdrop-blur"
-            >
-              <Star className="h-4 w-4 text-gold" />
-              Post, story &amp; carousel maker for iPhone
-            </motion.p>
-
             <motion.h1
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
@@ -42,11 +32,11 @@ export function Hero() {
               className="font-display text-[3.6rem] leading-[0.92] tracking-[-0.02em] text-ink sm:text-7xl lg:text-[6.2rem]"
             >
               Your camera roll,{" "}
-              <span className="relative inline-block italic text-olive-700">
+              <span className="relative inline-block italic text-red">
                 <span className="relative z-10">post-ready</span>
-                <Squiggle className="absolute -bottom-1 left-[-3%] z-0 h-5 w-[106%] text-butter" />
+                <Squiggle className="absolute -bottom-1 left-[-3%] z-0 h-5 w-[106%] text-cloud" />
               </span>
-              <span className="text-olive-700">.</span>
+              <span className="text-red">.</span>
             </motion.h1>
 
             <motion.p
@@ -69,7 +59,7 @@ export function Hero() {
               <AppStoreBadge location="hero" />
               <a
                 href="#templates"
-                className="text-[15px] font-bold text-ink underline decoration-olive-500 decoration-2 underline-offset-4 transition-colors hover:text-olive-700"
+                className="text-[15px] font-bold text-ink underline decoration-red decoration-2 underline-offset-4 transition-colors hover:text-red"
               >
                 See the templates
               </a>
@@ -128,7 +118,7 @@ export function Hero() {
               transition={{ delay: 0.85, duration: 0.7 }}
               className="polaroid absolute bottom-20 right-0 z-10 w-[44%] sm:right-[-3%]"
             >
-              <div className="tape tape-blush -top-3 left-1/2 -translate-x-1/2 rotate-[-3deg]" />
+              <div className="tape tape-red -top-3 left-1/2 -translate-x-1/2 rotate-[-3deg]" />
               <Image
                 src={designs.best1.src}
                 alt={designs.best1.alt}
@@ -138,7 +128,7 @@ export function Hero() {
                 className="block h-auto w-full"
                 priority
               />
-              <p className="absolute bottom-2 left-0 right-0 text-center font-hand text-xl text-ink-600">
+              <p className="absolute bottom-2 left-0 right-0 text-center font-display italic text-xl text-ink-600">
                 best month ever
               </p>
             </motion.div>
@@ -150,14 +140,14 @@ export function Hero() {
               className="absolute left-1/2 top-0 z-20 w-[270px] -translate-x-1/2 animate-float sm:w-[300px]"
             />
 
-            <Star className="animate-twinkle absolute right-[14%] top-6 z-30 h-12 w-12 text-gold drop-shadow-md" />
-            <Sparkle className="absolute bottom-[42%] left-[8%] z-30 h-7 w-7 text-blush-700" />
-            <Sparkle className="absolute right-[6%] top-[38%] z-30 h-5 w-5 text-olive-500" />
+            <Star className="animate-twinkle absolute right-[14%] top-6 z-30 h-12 w-12 text-red drop-shadow-md" />
+            <Sparkle className="absolute bottom-[42%] left-[8%] z-30 h-7 w-7 text-violet" />
+            <Sparkle className="absolute right-[6%] top-[38%] z-30 h-5 w-5 text-violet" />
 
-            <div className="absolute -left-2 bottom-24 z-30 hidden -rotate-6 rounded-xl bg-butter px-4 py-2 font-hand text-2xl font-bold text-ink shadow-xl shadow-ink/10 sm:block">
+            <div className="absolute -left-2 bottom-24 z-30 hidden -rotate-6 rounded-xl bg-lilac px-4 py-2 font-display italic text-2xl text-ink shadow-xl shadow-ink/10 sm:block">
               tap a photo, swap it ↗
             </div>
-            <div className="absolute -right-4 top-28 z-30 hidden rotate-[5deg] rounded-xl bg-blush px-4 py-2 font-hand text-2xl font-bold text-ink shadow-xl shadow-blush/40 sm:block">
+            <div className="absolute -right-4 top-28 z-30 hidden rotate-[5deg] rounded-xl bg-red px-4 py-2 font-display italic text-2xl text-paper shadow-xl shadow-red/30 sm:block">
               12 months, done ✿
             </div>
           </motion.div>

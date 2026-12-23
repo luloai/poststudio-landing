@@ -4,7 +4,6 @@ import { useState } from "react";
 import Image from "next/image";
 import { AnimatePresence, motion } from "framer-motion";
 
-import { Star } from "@/components/doodles";
 import { designs, type Design } from "@/lib/designs";
 
 interface Collection {
@@ -89,11 +88,8 @@ export function Templates() {
     <section id="templates" className="relative overflow-hidden bg-paper py-16 lg:py-24">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-2xl text-center">
-          <span className="text-sm font-bold uppercase tracking-[0.16em] text-olive-700">
-            Templates
-          </span>
-          <h2 className="mt-3 font-display text-4xl leading-[1.02] tracking-tight text-ink sm:text-5xl lg:text-6xl">
-            A template for <span className="italic text-olive-700">every</span> kind of post
+          <h2 className="font-display text-4xl leading-[1.02] tracking-tight text-ink sm:text-5xl lg:text-6xl">
+            A template for <span className="italic text-red">every</span> kind of post
           </h2>
           <p className="mt-4 text-lg text-ink-600">
             Grouped by moment, like on the app&apos;s Home screen. New ones show up
@@ -104,7 +100,7 @@ export function Templates() {
         <div
           role="tablist"
           aria-label="Template collections"
-          className="no-scrollbar mx-auto mt-10 flex max-w-full gap-2 overflow-x-auto px-1 pb-2 sm:justify-center"
+          className="no-scrollbar mx-auto mt-10 flex max-w-full gap-2 overflow-x-auto overflow-y-hidden px-1 pb-2 sm:justify-center"
         >
           {collections.map((c) => {
             const on = c.id === active;
@@ -147,7 +143,7 @@ export function Templates() {
               exit={{ opacity: 0, y: -10 }}
               transition={{ duration: 0.3 }}
             >
-              <p className="mx-auto mb-12 max-w-xl text-center font-hand text-2xl leading-snug text-ink-600">
+              <p className="mx-auto mb-12 max-w-xl text-center font-display italic text-2xl leading-snug text-ink-600">
                 {current.blurb}
               </p>
               <ul className="flex flex-wrap items-start justify-center gap-x-8 gap-y-12">
@@ -161,7 +157,7 @@ export function Templates() {
                     className="polaroid relative w-[230px] sm:w-[250px]"
                   >
                     <div
-                      className={`tape ${i % 2 ? "tape-sky" : ""} -top-3 left-1/2 -translate-x-1/2 ${
+                      className={`tape ${i % 2 ? "tape-red" : ""} -top-3 left-1/2 -translate-x-1/2 ${
                         i % 2 ? "rotate-[4deg]" : "rotate-[-3deg]"
                       }`}
                     />
@@ -174,10 +170,10 @@ export function Templates() {
                       className="block h-auto w-full"
                     />
                     <div className="absolute bottom-2 left-3 right-3 flex items-baseline justify-between">
-                      <span className="font-hand text-[22px] font-bold leading-none text-ink">
+                      <span className="whitespace-nowrap font-display text-xl italic leading-none text-ink">
                         {item.name}
                       </span>
-                      <span className="text-[11px] font-bold uppercase tracking-wider text-ink-400">
+                      <span className="whitespace-nowrap text-[10px] font-bold uppercase tracking-wide text-ink-400">
                         {item.meta}
                       </span>
                     </div>
@@ -188,8 +184,7 @@ export function Templates() {
           </AnimatePresence>
         </div>
 
-        <p className="mt-14 flex items-center justify-center gap-2 text-center text-[15px] font-semibold text-ink-500">
-          <Star className="h-4 w-4 text-gold" />
+        <p className="mt-14 text-center text-[15px] font-semibold text-ink-500">
           Or start from a blank post, square, story or any size you like.
         </p>
       </div>

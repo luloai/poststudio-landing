@@ -1,4 +1,4 @@
-/** Small hand-made shapes taken from the app: the icon's star and the empty photo slot's cloud. */
+/** Small hand-made shapes taken from the app: a star, and the icon's cloud. */
 
 export function Star({ className }: { className?: string }) {
   return (
@@ -6,7 +6,7 @@ export function Star({ className }: { className?: string }) {
       <path
         d="M12 2.2l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"
         fill="currentColor"
-        stroke="rgb(25 24 20 / 0.18)"
+        stroke="rgb(43 10 53 / 0.18)"
         strokeWidth="0.8"
         strokeLinejoin="round"
       />
@@ -33,12 +33,12 @@ export function Cloud({ className }: { className?: string }) {
   );
 }
 
-/** The rolling hills under every empty photo slot in the app. */
+/** The rolling hills from the app icon. */
 export function Hills({ className }: { className?: string }) {
   return (
     <svg className={className} viewBox="0 0 1440 160" preserveAspectRatio="none" aria-hidden="true">
-      <path d="M0 70C430 10 870 120 1440 40V160H0z" fill="#cadf8c" />
-      <path d="M0 115C460 60 900 150 1440 90V160H0z" fill="#8fa332" />
+      <path d="M0 70C430 10 870 120 1440 40V160H0z" fill="#7424b4" />
+      <path d="M0 115C460 60 900 150 1440 90V160H0z" fill="#dc1430" />
     </svg>
   );
 }

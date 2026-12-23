@@ -36,7 +36,7 @@ export function LegalPage({ children }: { children: React.ReactNode }) {
           </p>
           <Link
             href="/"
-            className="text-sm font-semibold text-olive-700 transition-colors hover:text-ink"
+            className="text-sm font-semibold text-violet transition-colors hover:text-ink"
           >
             &larr; Back to home
           </Link>
@@ -84,7 +84,7 @@ export function TextLink({
   return (
     <a
       href={href}
-      className="text-olive-700 underline underline-offset-2 hover:text-ink"
+      className="text-violet underline underline-offset-2 hover:text-ink"
       {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
     >
       {children}

@@ -44,10 +44,10 @@ src/
     screens.tsx           Horizontal strip of Simulator screenshots
     how-it-works.tsx      Three steps
     faq.tsx               FAQ + FAQPage structured data
-    download-cta.tsx      Olive call-to-action with stats
+    download-cta.tsx      Red call-to-action with stats
     footer.tsx            Footer
     phone-frame.tsx       iPhone bezel around a screenshot
-    doodles.tsx           Star, sparkle, cloud and hills from the app
+    doodles.tsx           Star, sparkle, and the icon's cloud and hills
     ui/                   shadcn/ui primitives
   lib/
     site.ts               Name, title, description, keywords, App Store URL/ID, facts
@@ -77,13 +77,12 @@ src/
 
 ## Design tokens
 
-Colors live in `@theme inline` in `src/app/globals.css`, taken from the app icon and templates:
+Colors live in `@theme inline` in `src/app/globals.css`, the same red and purple as the app and its icon:
 
-- `olive` — the icon's tile: brand, CTAs, the "Made in PostStudio" band
-- `butter` — the app's own accent (`#f6ec8e`): highlights and notes
-- `blush`, `sky` — the icon's pink square and the empty photo slot's sky
-- `gold` — the icon's star
-- `cherry` — the Christmas and "Best of this month" red
-- `paper`, `ink` — cream background and text
+- `red` — main actions, highlighted words, the download section and the icon's front hill
+- `violet` — small labels, the "Made in PostStudio" band and the icon's back hill
+- `lilac` — the sky in the hero, notes, cards (`lilac-100`) and highlights on dark sections
+- `cloud` — the icon's cream cloud
+- `paper`, `ink` — the app's near-white background and deep purple text
 
-Fonts: Instrument Serif (display), Figtree (body, one of the app's fonts), Caveat (handwritten notes).
+Fonts: Instrument Serif (headings, and notes in italic), Figtree (body, one of the app's fonts).
