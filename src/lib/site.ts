@@ -13,7 +13,7 @@ export const site = {
   description:
     "PostStudio turns your photos into Instagram posts, stories and carousels. Pick a template, add photos and words, and save it to Photos in any size. For iPhone.",
   privacyDescription:
-    "Privacy policy for PostStudio. No account, no ads, no analytics. Your designs and photos stay on your iPhone or iPad.",
+    "Privacy policy for PostStudio. How the app handles media, permissions and technical data on Android, iPhone and iPad.",
   keywords: [
     "instagram post maker",
     "instagram story templates",
@@ -83,7 +83,7 @@ export const appFeatures = [
   "Projects are saved on the iPhone as you work",
   "Export saves straight to Photos, with Share as a second option",
   "New templates arrive without an app update",
-  "No account, no ads, no analytics",
+  "No account or ads",
 ] as const;
 
 export function absoluteUrl(path = "/"): string {

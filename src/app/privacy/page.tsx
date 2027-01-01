@@ -17,14 +17,14 @@ export default function PrivacyPolicy() {
       <h1 className="mb-3 font-display text-4xl tracking-tight text-ink sm:text-5xl">
         Privacy Policy for {site.name}
       </h1>
-      <p className="mb-10 text-sm text-ink-500">Last updated: December 23, 2026</p>
+      <p className="mb-10 text-sm text-ink-500">Last updated: January 1, 2027</p>
 
       <p className="mb-10 leading-relaxed text-ink-800">
-        <strong>{site.name}</strong> helps you turn your photos into posts,
-        stories and carousels. This policy explains what the app stores, what
-        it sends over the internet, and what control you have. The short
-        version: there is no account, no ads and no analytics, and your
-        photos and designs stay on your iPhone or iPad.
+        {site.company} provides {site.name} for Android, iPhone and iPad.
+        You can edit photos and videos without an account or ads. The app
+        processes your designs locally and does not upload them to us.
+        The Android cutout tool uses Google ML Kit, which sends technical
+        metrics to Google, not your images.
       </p>
 
       <Section title="1. What stays on your device">
@@ -36,9 +36,12 @@ export default function PrivacyPolicy() {
           ]}
         />
         <p className="mt-4 leading-relaxed text-ink-800">
-          All of this is saved inside the app on your device. {site.company}{" "}
-          has no copy of it and cannot see it. Deleting a project, or the app,
-          deletes it.
+          Delete projects in the app or uninstall it to remove its private
+          local data, including cached files. On Android you can also clear
+          app storage in Settings. Original media, exported files and copies
+          shared with others are separate. Depending on your device settings,
+          system backups or photo sync may keep copies. Manage these through
+          your backup or photo provider.
         </p>
       </Section>
 
@@ -46,23 +49,29 @@ export default function PrivacyPolicy() {
         <List
           items={[
             <>
-              <strong>Photos</strong>: to show your library so you can pick
-              photos and videos for a design, and to save finished designs to
-              Photos.
+              <strong>Android photos and videos</strong>: the in-app gallery
+              requests library access so you can browse and select media.
+              You can limit access to selected items on supported devices
+              or use the system picker without granting full access. Older
+              Android versions use storage permissions to read media and,
+              on Android 9 and earlier, save exports.
             </>,
             <>
-              <strong>Camera and microphone</strong>: only if you choose to
+              <strong>iPhone and iPad photos</strong>: to choose photos and
+              videos and save your designs to Photos.
+            </>,
+            <>
+              <strong>Camera and microphone (iOS/iPadOS)</strong>: only if you choose to
               take a photo or record a video from inside the app.
             </>,
             <>
-              <strong>Local network</strong>: used only to try new templates
+              <strong>Local network (iOS/iPadOS)</strong>: used only to try new templates
               from a computer on the same Wi-Fi while they are being made.
             </>,
           ]}
         />
         <p className="mt-4 leading-relaxed text-ink-800">
-          You can change any of these in the Settings app of your iPhone or
-          iPad at any time.
+          You can change any of these in your device settings at any time.
         </p>
       </Section>
 
@@ -71,14 +80,27 @@ export default function PrivacyPolicy() {
           items={[
             <>
               <strong>New templates</strong>: the app downloads the template
-              catalogue from our templates server. The request contains no
-              photos, designs or personal details. Like any web server, it
-              sees the request&apos;s IP address.
+              catalogue and template files over HTTPS. The server receives
+              your IP address, the resources requested and, if configured,
+              a template preview code. It does not receive your projects.
             </>,
             <>
-              <strong>Fonts</strong>: fonts are loaded from Google Fonts, which
-              sees the request&apos;s IP address. See{" "}
-              <TextLink href="https://policies.google.com/privacy">Google&apos;s Privacy Policy</TextLink>.
+              <strong>Fonts</strong>: Google Fonts receives your IP address
+              and browser information when the editor requests fonts.
+            </>,
+            <>
+              <strong>Android cutouts</strong>: Google Play services may
+              download a model. Google ML Kit processes images on the device
+              and does not send the images or resulting cutouts to Google.
+              It sends device and app information, device or installation
+              identifiers, feature events, image format and dimensions,
+              input and output sizes, timings and error codes over HTTPS
+              for diagnostics and usage analytics. Google uses these metrics
+              to maintain and improve its APIs and detect abuse. See{" "}
+              <TextLink href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit data disclosures</TextLink>
+              {" "}and{" "}
+              <TextLink href="https://policies.google.com/privacy">Google’s Privacy Policy</TextLink>
+              {" "}for details about processing and retention.
             </>,
             <>
               <strong>Sharing</strong>: when you use Share, the design goes
@@ -87,25 +109,24 @@ export default function PrivacyPolicy() {
           ]}
         />
         <p className="mt-4 leading-relaxed text-ink-800">
-          Your photos and designs are never uploaded to {site.company}.
+          This website uses Umami to measure page visits. That website
+          analytics script is separate from the app.
         </p>
       </Section>
 
-      <Section title="4. No tracking">
-        <List
-          items={[
-            "No account, sign-up or login",
-            "No ads",
-            "No analytics, crash reporting or tracking SDKs",
-            "No selling or sharing of personal data",
-          ]}
-        />
+      <Section title="4. Support and privacy requests">
+        <p className="leading-relaxed text-ink-800">
+          We do not sell personal data. If you email us, we receive your
+          address and anything you include so we can respond. To ask about
+          retention or request deletion of information we hold, contact us
+          below. We cannot access or delete projects stored on your device.
+        </p>
       </Section>
 
       <Section title="5. Children">
         <p className="leading-relaxed text-ink-800">
-          {site.name} does not knowingly collect personal information from
-          anyone, including children.
+          If you believe a child has
+          sent us personal information, please contact us below.
         </p>
       </Section>
 
@@ -118,7 +139,7 @@ export default function PrivacyPolicy() {
 
       <Section title="7. Contact">
         <p className="leading-relaxed text-ink-800">
-          Questions? Email{" "}
+          Sara Ortiz Drada and Yesid López are the data controllers for PostStudio. For privacy questions or deletion requests, email{" "}
           <TextLink href={`mailto:${site.supportEmail}`}>{site.supportEmail}</TextLink>.
         </p>
       </Section>

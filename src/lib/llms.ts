@@ -22,7 +22,7 @@ ${site.name} is for anyone looking for an Instagram post maker, story templates,
 ## Pages
 
 - [Home](${absoluteUrl("/")}): Product landing page for the ${site.name} iPhone app
-- [Privacy Policy](${absoluteUrl("/privacy")}): No account, no analytics; photos and designs stay on the device
+- [Privacy Policy](${absoluteUrl("/privacy")}): On-device editing, permissions and Android diagnostics
 - [Full product brief](${absoluteUrl("/llms-full.txt")}): Longer factual summary for AI agents
 
 ## Get the app
@@ -90,7 +90,7 @@ ${features}
 
 ## Privacy
 
-No account, no ads, no analytics or tracking SDKs. Photos and designs stay on the device and are never uploaded. The app goes online to download new templates and fonts.
+PostStudio edits photos and videos locally without uploading your designs to Lulo. It downloads templates and fonts. On Android, Google ML Kit sends technical usage and diagnostic data to Google, not your photos or cutouts.
 
 ## Not supported
 
