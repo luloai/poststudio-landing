@@ -53,7 +53,7 @@ export function getFaqs(): FaqItem[] {
     {
       question: "Are my photos private?",
       answer:
-        "Your photos and designs stay on your iPhone or iPad. PostStudio reads your photo library only so you can pick photos, has no analytics or tracking, and never uploads your designs. It goes online only to download new templates and fonts.",
+        "PostStudio edits photos and videos locally without uploading your designs to Lulo. It downloads templates and fonts. On Android, Google ML Kit sends technical usage and diagnostic data to Google, not your photos or cutouts.",
     },
     {
       question: "Is PostStudio available on Android?",
