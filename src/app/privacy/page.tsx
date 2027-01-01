@@ -139,7 +139,7 @@ export default function PrivacyPolicy() {
 
       <Section title="7. Contact">
         <p className="leading-relaxed text-ink-800">
-          Questions? Email{" "}
+          Sara Ortiz Drada and Yesid López are the data controllers for PostStudio. For privacy questions or deletion requests, email{" "}
           <TextLink href={`mailto:${site.supportEmail}`}>{site.supportEmail}</TextLink>.
         </p>
       </Section>
